@@ -23,3 +23,28 @@ public class CapitalizeWord {
         capital(str);
     }
 }
+public class CapitalizeWord {
+    public static void capital(String str){
+        char[] arr = str.toCharArray();
+        int n = arr.length;
+
+        for(int i = 0; i < n; i++){
+
+            if(arr[i] == ' ')
+                continue;
+
+            if(i == 0 || arr[i-1] == ' ')
+                arr[i] = Character.toUpperCase(arr[i]);
+
+            if(i == n-1 || arr[i+1] == ' ')
+                arr[i] = Character.toUpperCase(arr[i]);
+        }
+
+        System.out.println(new String(arr));
+    }
+
+    public static void main(String[] args) {
+        String str = "take u forward is awesome";
+        capital(str);
+    }
+}
