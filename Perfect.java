@@ -13,7 +13,7 @@ public class Perfect {
         return b;
     }
     public static void main(String[] args) {
-        int a=15;
+        int a=6;
         System.out.println(perfect(a));
     }
 }

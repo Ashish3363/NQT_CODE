@@ -6,8 +6,11 @@ public class removeDuplicate {
         } else {
             int i = 0;
             for (int j = 1; j < n; j++) {
-                if (arr[j] != arr[i]) {
-                    i++;
+                if (arr[j] == arr[i]) {
+                    // duplicate element → do nothing
+                } else {
+                    // new unique element found
+                    i = i + 1;
                     arr[i] = arr[j];
                 }
             }
@@ -24,3 +27,5 @@ public class removeDuplicate {
         }
     }
 }
+
+// output 1 2 3
